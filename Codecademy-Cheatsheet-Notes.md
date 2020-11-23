@@ -1,7 +1,7 @@
 [Resource](https://www.codecademy.com/learn/learn-java/modules/learn-java-hello-world/cheatsheet)
 1. [Hello World](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#hello-world)
 2. [Variables](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#variables)
-3. [Object-Oriented Java](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#object-oriented-java)
+3. [Object Oriented Java](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#object-oriented-java)
 4. [Conditionals and Control Flow](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#conditionals-and-control-flow)
 5. [Arrays and ArrayLists](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#arrays-and-arraylists)
 6. [Loops](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#loops)
