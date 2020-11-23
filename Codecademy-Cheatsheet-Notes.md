@@ -189,7 +189,7 @@ class Dog extends Animal {
 Alternatively, we can also completely override a parent class constructor by writing a new constructor for the child class.
 ```
 Dog() {
-    this.sound = "woof";
+  this.sound = "woof";
 }
 ```
 
