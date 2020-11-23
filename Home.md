@@ -7,4 +7,4 @@
 * [Oliver Kennedy](https://github.com/olliekennedy)
 * [Fabiha Hassan](https://github.com/FabihaHassan123)
 * [Jamie Joyce](https://github.com/JamieJoyce01?tab=repositories)
-* [Sabarinath Kunnambath](http://www.google.com)
+* [Sabarinath Kunnambath](https://github.com/Sabari-code)
