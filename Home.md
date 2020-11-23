@@ -11,3 +11,4 @@
 
 ## Contents 
 * [Codecademy Notes](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes)
+* [Creating a Simple Java Program](https://github.com/its-intricate/acebook-JOSEF/wiki/Creating-a-Simple-Java-Program)
