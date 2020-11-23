@@ -44,7 +44,7 @@ Variables must be declared with the appropriate data type or the program will no
 * strings `String name = "Bob";`
 > use double quotes " "
 
-> For conditionals, use .equals() instead of == as Strings are not primitive
+> When comparing, use .equals() instead of == as Strings are not primitive
 ***
 
 * integers `int num1 = 10;`
@@ -54,6 +54,26 @@ Variables must be declared with the appropriate data type or the program will no
 > use single quotes ' '
 
 # Object Oriented Java
+### Instances
+Java classes contain a constructor method which is used to create instances of the class.
+The constructor is named after the class. If no constructor is defined, a default empty constructor is used.
+```
+public class Person {
+  int age;
+  String name;
+  
+  // Constructor method
+  public Person(int age, String name) {
+    this.age = age;
+    this.name = name;
+  }
+  
+  public static void main(String[] args) {
+    Person Bob = new Person(31, "Bob");
+    Person Alice = new Person(27, "Alice");
+  }
+}
+```
 
 # Arrays and Array Lists
 
