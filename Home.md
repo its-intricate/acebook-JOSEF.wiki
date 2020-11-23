@@ -8,3 +8,6 @@
 * [Fabiha Hassan](https://github.com/FabihaHassan123)
 * [Jamie Joyce](https://github.com/JamieJoyce01?tab=repositories)
 * [Sabarinath Kunnambath](https://github.com/Sabari-code)
+
+## Contents 
+* [Codecademy Notes](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes)
