@@ -194,12 +194,78 @@ Dog() {
 ```
 
 ### Protected and Final keywords
+We can use the protected and final keywords to control child class access to parent class members.
+
+`protected` keeps a parent class member accessible to its child classes, to files within its own package, and by subclasses of this class in another package.
+
+Adding `final` before a parent class method’s access modifier makes it so that any child classes cannot modify that method - it is immutable.
+```
+class Student {
+ 
+  protected double gpa;
+  // any child class of Student can access gpa 
+  
+  
+  final protected boolean isStudent() {
+    
+    return true;
+    
+  }
+  // any child class of Student cannot modify isStudent()
+}
+```
 
 ### Polymorphism
+Polymorphism allows a child class to share the information and behaviour of its parent class while also incorporating its own functionality. This allows for the benefits of simplified syntax and reduced cognitive overload for developers.
+```
+class Animal {
+  public void greeting() {
+    System.out.println("The animal greets you.");
+  }
+}
 
-### Method Overriding
+class Cat extends Animal {
+  @Override
+  public void greeting() {
+    System.out.println("The cat meows.");
+  }
+}
+ 
+class MainClass {
+  public static void main(String[] args) {
+    Animal animal1 = new Animal();
+    Animal cat1 = new Cat();
+
+    animal1.greeting();
+       > "The animal greets you."
+
+    cat1.greeting();
+       > "The cat meows."
+  }
+}
+```
 
 ### Child Classes in Arrays and ArrayLists
+Polymorphism allows us to put instances of different classes that share a parent class together in an array or ArrayList.
+```
+class Animal {}
+
+class Dog extends Animal {}
+
+class Cat extends Animal {}
+
+class Pig extends Animal {}
+
+cat1 = new Cat();
+dog1 = new Dog();
+pig1 = new Pig();
+ 
+Animal[] animals = {cat1, dog1, pig1};
+ 
+for (Animal animal : animals) {
+  animal.sound();
+}
+```
 
 # Debugging
 - to be added
