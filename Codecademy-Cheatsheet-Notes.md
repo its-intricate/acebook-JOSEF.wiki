@@ -1,13 +1,13 @@
 [Resource](https://www.codecademy.com/learn/learn-java/modules/learn-java-hello-world/cheatsheet)
-1. [Hello World]
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
+1. [Hello World](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#hello-world)
+2. [Variables](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#variables)
+3. [Object-Oriented Java](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#object-oriented-java)
+4. [Conditionals and Control Flow](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#conditionals-and-control-flow)
+5. [Arrays and ArrayLists](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#arrays-and-arraylists)
+6. [Loops](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#loops)
+7. [String Methods](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#string-methods)
+8. [Inheritance and Polymorphism](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#inheritance-and-polymorphism)
+9. [Debugging](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes#debugging)
 
 # Hello World
 * printing to the console
@@ -278,3 +278,5 @@ for (Animal animal : animals) {
 
 # Debugging
 - to be added
+
+[Back to Top](https://github.com/its-intricate/acebook-JOSEF/wiki/Codecademy-Cheatsheet-Notes)
