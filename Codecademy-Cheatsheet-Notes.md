@@ -52,6 +52,9 @@ Variables must be declared with the appropriate data type or the program will no
 
 * single characters `char answer = 'y';`
 > use single quotes ' '
+***
+
+* floats `float k = (float)12.5;`
 
 # Object Oriented Java
 ### Instances
@@ -63,8 +66,8 @@ public class Person {
   String name;
   
   // Constructor method
-  public Person(int age, String name) {
-    this.age = age;
+  public Person(int a, String name) {
+    age = a;
     this.name = name;
   }
   
@@ -74,13 +77,24 @@ public class Person {
   }
 }
 ```
+### Methods
+In Java, methods are defined with a method signature, which specifies the scope (private or public), return type, name of the method, and any parameters it receives.
+```
+public int sum(int a, int b) {
+  return(a + b);
+}
+```
 
 # Arrays and Array Lists
 
+
 # Loops
+
 
 # String Methods
 
+
 # Inheritance and Polymorphism
+
 
 # Debugging
