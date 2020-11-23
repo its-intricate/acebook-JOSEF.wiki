@@ -13,7 +13,7 @@ multi-line comment!
 */
 ```
 
-### Main Method
+### `Main()` Method
 In Java, every application must contain a `main()` method, which is the entry point for the application. All other methods are invoked from the `main()` method.
 The signature of the method is `public static void main(String[] args) { }`. It accepts a single argument: an array of elements of type String.
 
@@ -62,8 +62,8 @@ public class Person {
   String name;
   
   // Constructor method
-  public Person(int a, String name) {
-    age = a;
+  public Person(int age, String name) {
+    this.age = age;
     this.name = name;
   }
   
@@ -81,8 +81,12 @@ public int sum(int a, int b) {
 }
 ```
 
+# Conditionals and Control Flow
+- to be added
+
 # Arrays and ArrayLists
 ### Fixed Arrays
+Arrays are fixed in size and their elements are ordered.
 In Java, an array can be created in the following ways:
 * Using the `{}` notation, by adding each element all at once. `int[] age = {20, 21, 30};`
 * Using the `new` keyword, and assigning each position of the array individually.
@@ -117,12 +121,77 @@ students.remove("Lily");
 ```
 
 # Loops
+When creating a `for-each` statement, you must include the `for` keyword and two expressions inside of parentheses, separated by a colon. These include:
+1. The handle for an element we’re currently iterating over.
+2. The source array or ArrayList we’re iterating over.
+```
+int[] numbers = {1, 2, 3, 4, 5};
 
+for (int num : numbers) {  
+    System.out.println(num);
+}
+```
 
 # String Methods
-
+* `length()`
+* `concat()`
+* `equals()` and `.equalsIgnoreCase()`
+* `indexOf()`
+* `charAt()`
+* `toUpperCase()` and `toLowerCase()`
 
 # Inheritance and Polymorphism
+### Inheritance
+This allows for one class (child class) to inherit the fields and methods of another class (parent class). When defining a child class in Java, we use the keyword `extends` to inherit from a parent class.
+```
+class Animal {}
 
+class Dog extends Animal {}
+```
+
+### `Main()` Method
+In simple Java programs, you may work with just one class and one file. However, as your programs become more complex you will work with multiple classes, each of which requires its own file. Only one of these files in the Java package requires a main() method, and this is the file that will be run in the package.
+
+For example, say we have two files in our Java package for two different classes:
+1. Shape, the parent class.
+2. Square, the child class.
+
+If the Java file containing our Shape class is the only one with a main() method, this is the file that will be run for our Java package.
+```
+// in Shape.java
+class Shape {
+  public static void main(String[] args) {
+    Square sq = new Square();
+  }
+}
+ 
+// in Square.java
+class Square extends Shape {}
+```
+
+### `super()`
+In Java, a child class inherits its parent’s fields and methods, meaning it also inherits the parent’s constructor. Sometimes we may want to modify the constructor, in which case we can use the super() method, which acts like the parent constructor inside the child class constructor.
+```
+class Animal {
+  String sound;
+  
+  Animal(String snd) {
+    this.sound = snd;
+  }
+}
+
+class Dog extends Animal {
+  Dog() {
+    super("woof");
+  }
+}
+```
+Alternatively, we can also completely override a parent class constructor by writing a new constructor for the child class.
+```
+Dog() {
+    this.sound = "woof";
+}
+```
 
 # Debugging
+- to be added
