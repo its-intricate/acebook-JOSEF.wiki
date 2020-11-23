@@ -1,4 +1,13 @@
 [Resource](https://www.codecademy.com/learn/learn-java/modules/learn-java-hello-world/cheatsheet)
+1. [Hello World]
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
 
 # Hello World
 * printing to the console
