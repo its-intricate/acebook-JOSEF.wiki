@@ -1,11 +1,11 @@
 [Resource](https://www.codecademy.com/learn/learn-java/modules/learn-java-hello-world/cheatsheet)
 
-## Hello World
+# Hello World
 * printing to the console
-```System.out.println("Hello, world!");```
+`System.out.println("Hello, world!");`
 
 * comments
-```// I am a single line comment!```
+`// I am a single line comment!`
 ```
 /*
 I am a 
@@ -24,6 +24,7 @@ public static void main(String[] args) {
 ### Classes
 A Java program must have one class whose name is the same as the program filename.
 ```
+// in Person.java
 public class Person {
   
   public static void main(String[] args) { 
@@ -32,16 +33,34 @@ public class Person {
 }
 ```
 
-## Variables
+# Variables
+In Java, the type of a variable is checked at compile time. This is known as static typing. It has the advantage of catching the errors at compile time rather than at execution time.
+Variables must be declared with the appropriate data type or the program will not compile.
+***
 
-## Object Oriented Java
+* boolean `boolean isMarried = false;`
+***
 
-## Arrays and Array Lists
+* strings `String name = "Bob";`
+> use double quotes " "
 
-## Loops
+> For conditionals, use .equals() instead of == as Strings are not primitive
+***
 
-## String Methods
+* integers `int num1 = 10;`
+***
 
-## Inheritance and Polymorphism
+* single characters `char answer = 'y';`
+> use single quotes ' '
 
-## Debugging
+# Object Oriented Java
+
+# Arrays and Array Lists
+
+# Loops
+
+# String Methods
+
+# Inheritance and Polymorphism
+
+# Debugging
