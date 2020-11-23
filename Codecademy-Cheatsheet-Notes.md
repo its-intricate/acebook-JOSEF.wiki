@@ -14,12 +14,8 @@ multi-line comment!
 ```
 
 ### Main Method
-In Java, every application must contain a main() method, which is the entry point for the application. All other methods are invoked from the main() method.
-The signature of the method is public static void main(String[] args) { }. It accepts a single argument: an array of elements of type String.
-```
-public static void main(String[] args) {
-}
-```
+In Java, every application must contain a `main()` method, which is the entry point for the application. All other methods are invoked from the `main()` method.
+The signature of the method is `public static void main(String[] args) { }`. It accepts a single argument: an array of elements of type String.
 
 ### Classes
 A Java program must have one class whose name is the same as the program filename.
@@ -85,8 +81,40 @@ public int sum(int a, int b) {
 }
 ```
 
-# Arrays and Array Lists
+# Arrays and ArrayLists
+### Fixed Arrays
+In Java, an array can be created in the following ways:
+* Using the `{}` notation, by adding each element all at once. `int[] age = {20, 21, 30};`
+* Using the `new` keyword, and assigning each position of the array individually.
+```
+int[] marks = new int[3];
+marks[0] = 50; 
+marks[1] = 70;
+marks[2] = 93;
+```
 
+### Dynamic ArrayLists
+In Java, an `ArrayList` is used to represent a dynamic list.
+An `ArrayList` allows flexibility by being able to both add and remove elements.
+```
+// import the ArrayList package
+import java.util.ArrayList;
+ 
+// create an ArrayList called students
+ArrayList<String> students = new ArrayList<String>();
+```
+
+To add elements to an ArrayList, you use the `add()` method.
+```
+students.add("John");
+students.add("Lily");
+students.add("Samantha");
+```
+To remove elements from an ArrayList, you use the `remove()` method either directly specifying the element or its index.
+```
+students.remove(2);
+students.remove("Lily");
+```
 
 # Loops
 
