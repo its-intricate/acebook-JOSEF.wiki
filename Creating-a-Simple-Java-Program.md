@@ -41,12 +41,13 @@ public class HelloWorld {
 }
 ```
 
-### Compiling and running in terminal
+## Compiling and running in terminal
+* If you're using a text editor create a file called 'HelloWorld.java' in your directory
 * Make sure you're in the same directory as the file you want to run
 * Compile your file by entering
-``` javac HelloWorld.java ```
+``` javac HelloWorld.java ``` (the name of the file)
 * Run your file by entering 
-``` java HelloWorld ```
+``` java HelloWorld ``` (the name of the class)
 
 
 
