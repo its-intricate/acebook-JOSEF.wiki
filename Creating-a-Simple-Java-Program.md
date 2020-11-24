@@ -45,10 +45,9 @@ public class HelloWorld {
 * If you're using a text editor create a file called 'HelloWorld.java' in your directory
 * Make sure you're in the same directory as the file you want to run
 * Compile your file by entering
-``` javac HelloWorld.java ``` (the name of the file)
+``` javac HelloWorld.java ```
 * Run your file by entering 
-``` java HelloWorld ``` (the name of the class)
-
+``` java HelloWorld ``` 
 
 
 
