@@ -3,4 +3,4 @@
 
 [Spring](https://start.spring.io/)
 
-[React codecademy cheatsheet] https://www.codecademy.com/learn/react-101/modules/react-101-jsx-u/cheatsheet
+[React codecademy cheatsheet](ttps://www.codecademy.com/learn/react-101/modules/react-101-jsx-u/cheatsheet)
